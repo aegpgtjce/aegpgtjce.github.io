@@ -297,6 +297,11 @@ select{background-image:linear-gradient(45deg,transparent 50%,#871112 50%),linea
 .linha h3{margin-top:4px;font-size:29px}
 .linha p{margin-top:6px;max-width:66ch}
 @media(min-width:760px){.linha{padding-left:0}.fita,.fecho{left:274px}.linha article{display:grid;grid-template-columns:246px minmax(0,1fr);column-gap:98px}.linha time{grid-row:1/3;text-align:right;font-size:24px;white-space:nowrap;padding-top:7px}.linha h3{margin-top:0;font-size:33px}}
+.linha figure{margin:16px 0 0}
+.linha figure img{display:block;width:100%;height:auto;border-radius:10px}
+.linha figcaption{margin-top:9px;font-size:15px;line-height:1.4;color:var(--suave)}
+@media(min-width:760px){.linha figure{grid-column:2;max-width:360px}}
+@media(min-width:1080px){.linha .cf{grid-template-columns:246px minmax(0,1fr) 360px;grid-template-rows:auto auto 1fr}.linha .cf time{grid-row:1/4}.linha .cf figure{grid-column:3;grid-row:1/4;margin:6px 0 0}}
 </style>
 <section id="historia"><div class="miolo">
 <h2>O que a associação já fez</h2>
@@ -305,9 +310,10 @@ select{background-image:linear-gradient(45deg,transparent 50%,#871112 50%),linea
 <div class="fita" aria-hidden="true"><svg><defs><pattern id="pfita" width="34" height="138" patternUnits="userSpaceOnUse"><rect width="34" height="138" fill="#5b0a0c"/><path d="M4 0V138M30 0V138" stroke="#8e2a2a" stroke-width="1.500" stroke-dasharray="5 4.200"/><use href="#nome" fill="#fff" transform="translate(24.400 20) rotate(90) scale(.16)"/></pattern></defs><rect width="34" height="4140" fill="url(#pfita)"/></svg></div>
 <svg class="fecho" viewBox="0 0 34 58" aria-hidden="true"><path d="M17 26V46A5 5 0 0 0 27 46V34" fill="none" stroke="#8b8e95" stroke-width="4.500" stroke-linecap="round"/><circle cx="17" cy="24" r="6" fill="none" stroke="#a5a8ae" stroke-width="4"/><rect x="-1" y="-4" width="36" height="20" rx="3" fill="url(#aco)"/><path d="M5 3H29M5 10H29" stroke="#6d7077" stroke-width="1.500"/></svg>
 <article><time datetime="2025-07-14">14 de julho de 2025</time><h3>Fundação</h3><p>Assembleia no Fórum Clóvis Beviláqua, com participação por vídeo, aprova o Estatuto por unanimidade e elege a primeira diretoria.</p></article>
+<article class="cf"><time datetime="2025-07-17">17 a 20 de julho de 2025</time><h3>Congresso da UNE</h3><p>A associação participa do 60º Congresso da União Nacional dos Estudantes, em Goiânia, representada pelo presidente.</p><figure><img src="foto-une-900.jpg" srcset="foto-une-900.jpg 900w, foto-une-1440.jpg 1440w" sizes="(min-width:760px) 360px, calc(100vw - 102px)" width="900" height="1125" loading="lazy" alt="Lauro Ariel e Bianca Borges abraçados, com camisa e moletom da UNE, em um ginásio"><figcaption>Lauro Ariel com Bianca Borges, presidente da UNE.</figcaption></figure></article>
 <article><time datetime="2025-09-09">9 e 10 de setembro de 2025</time><h3>Curso de e-SAJ e PJe</h3><p>Treinamento nos sistemas do Judiciário, em parceria com o Centro Acadêmico Arnaldo Vasconcelos, do Direito da Unifor.</p></article>
 <article><time datetime="2026-04-01">1º de abril de 2026</time><h3>Reunião com o Tribunal</h3><p>A Secretaria de Gestão de Pessoas recebe a associação para tratar de bolsa, transporte, férias e formação.</p></article>
-<article><time datetime="2026-04-13">13 a 15 de abril de 2026</time><h3>Brasília</h3><p>A associação leva a parlamentares o pedido de avanço do PL 4579/2009, que amplia o limite do estágio para três anos.</p></article>
+<article class="cf"><time datetime="2026-04-13">13 a 15 de abril de 2026</time><h3>Brasília</h3><p>A associação leva a parlamentares o pedido de avanço do PL 4579/2009, que amplia o limite do estágio para três anos.</p><figure><img src="foto-brasilia-900.jpg" srcset="foto-brasilia-900.jpg 900w, foto-brasilia-1440.jpg 1440w" sizes="(min-width:760px) 360px, calc(100vw - 102px)" width="900" height="1125" loading="lazy" alt="Lauro Ariel conversa com a deputada Bia Kicis em uma sala da Câmara dos Deputados"><figcaption>Lauro Ariel com a deputada federal Bia Kicis, na Câmara dos Deputados, em 14 de abril de 2026.</figcaption></figure></article>
 <article><time datetime="2026-04-22">22 de abril de 2026</time><h3>Ofício 8/26</h3><p>Pedido de reajuste da bolsa e do transporte e de 30 dias de recesso, com um quadro comparativo entre tribunais.</p></article>
 <article><time datetime="2026-05-05">5 de maio de 2026</time><h3>Ofício 11/26 e acesso ao SEI</h3><p>Pedido de curso de entrada e de acompanhamento nas unidades. No mesmo dia, manifestação no processo que pede acesso automático ao SEI.</p></article>
 </div>
