@@ -284,6 +284,11 @@ select{background-image:linear-gradient(45deg,transparent 50%,#871112 50%),linea
 </div></section>
 
 <style>
+.foto{margin:30px 0 0}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 100%;border-radius:12px}
+.foto figcaption{margin-top:12px;font-size:16px;line-height:1.45;color:var(--suave)}
+@media(max-width:699px){.foto img{width:calc(100% + 40px);max-width:none;margin-inline:-20px;border-radius:0}}
+@media(min-width:860px){.foto img{aspect-ratio:2/1}}
 .linha{position:relative;margin:44px 0 40px;padding-left:62px}
 .fita{position:absolute;left:0;top:0;width:34px;height:100%;overflow:hidden}.fita svg{position:absolute;left:0;bottom:0;width:34px;height:4140px}
 .linha article{padding-bottom:36px}
@@ -295,6 +300,7 @@ select{background-image:linear-gradient(45deg,transparent 50%,#871112 50%),linea
 </style>
 <section id="historia"><div class="miolo">
 <h2>O que a associação já fez</h2>
+<figure class="foto"><img src="foto-fundacao-1200.jpg" srcset="foto-fundacao-1200.jpg 1200w, foto-fundacao-2000.jpg 2000w" sizes="(min-width:1200px) 1160px, 100vw" width="1200" height="800" loading="lazy" alt="Grupo de estagiários em pé, lado a lado, diante de um painel colorido no Fórum Clóvis Beviláqua"><figcaption>Assembleia de fundação, em 14 de julho de 2025, no Espaço de Convivência dos Servidores do Fórum Clóvis Beviláqua.</figcaption></figure>
 <div class="linha">
 <div class="fita" aria-hidden="true"><svg><defs><pattern id="pfita" width="34" height="138" patternUnits="userSpaceOnUse"><rect width="34" height="138" fill="#5b0a0c"/><path d="M4 0V138M30 0V138" stroke="#8e2a2a" stroke-width="1.500" stroke-dasharray="5 4.200"/><use href="#nome" fill="#fff" transform="translate(24.400 20) rotate(90) scale(.16)"/></pattern></defs><rect width="34" height="4140" fill="url(#pfita)"/></svg></div>
 <svg class="fecho" viewBox="0 0 34 58" aria-hidden="true"><path d="M17 26V46A5 5 0 0 0 27 46V34" fill="none" stroke="#8b8e95" stroke-width="4.500" stroke-linecap="round"/><circle cx="17" cy="24" r="6" fill="none" stroke="#a5a8ae" stroke-width="4"/><rect x="-1" y="-4" width="36" height="20" rx="3" fill="url(#aco)"/><path d="M5 3H29M5 10H29" stroke="#6d7077" stroke-width="1.500"/></svg>
